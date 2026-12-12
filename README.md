@@ -20,5 +20,7 @@ File: `pwm_oscilloscope.ino`
 ### 4. Parking Sensor with LED Indicators
 Extends the parking sensor with red, yellow and green LEDs on pins 2, 3, 4. Red: closer than 10 cm, yellow: 10 to 100 cm, green: farther than 100 cm. The buzzer beeps faster as the object gets closer.
 File: `parking_sensor_leds.ino`
+
+![Parking sensor with LEDs](parking_sensor_leds.png)
 ## Tools
 Arduino Uno, Tinkercad, C/C++
