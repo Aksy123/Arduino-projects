@@ -22,5 +22,11 @@ Extends the parking sensor with red, yellow and green LEDs on pins 2, 3, 4. Red:
 File: `parking_sensor_leds.ino`
 
 ![Parking sensor with LEDs](parking_sensor_leds.png)
+### 5. LDR Night Light
+Automatic night light using an LDR and a 10k resistor as a voltage divider on A0. The LED on pin 9 turns ON in darkness and OFF in light, based on a threshold value read with `analogRead()`.
+
+File: `ldr_night_light.ino`
+
+![LDR night light](ldr_night_light.png)
 ## Tools
 Arduino Uno, Tinkercad, C/C++
