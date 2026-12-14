@@ -30,7 +30,7 @@ Automatic night light using an LDR and a 10k resistor as a voltage divider on A0
 A potentiometer on A0 controls the angle of a servo on pin 9 (0 to 180 degrees). The value read with `analogRead()` is converted to an angle using `map()`, and the angle is printed on the Serial Monitor.
 File: `servo-potentiometer/servo_pot_control.ino`
 
-![Servo with potentiometer](servo-potentiometer/servo-pot-circuit.png)
+![Servo with potentiometer](servo-pot-circuit.png)
 File: `ldr_night_light.ino`
 
 
