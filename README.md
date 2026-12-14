@@ -7,6 +7,7 @@ Beginner Arduino Uno projects, built and tested in Tinkercad.
 ### 1. Traffic Light
 3 LEDs (red, yellow, green) on pins 9, 6, 4 with a resistor each.
 File: `traffic_light.ino`
+![Traffic light](traffic%20light%20system.png)
 
 ### 2. Ultrasonic Parking Sensor
 HC-SR04 ultrasonic sensor and a piezo buzzer. The buzzer beeps faster as an object gets closer, and stays on below 10 cm.
