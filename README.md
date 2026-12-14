@@ -7,27 +7,33 @@ Beginner Arduino Uno projects, built and tested in Tinkercad.
 ### 1. Traffic Light
 3 LEDs (red, yellow, green) on pins 9, 6, 4 with a resistor each.
 File: `traffic_light.ino`
+
 ![Traffic light](traffic%20light%20system.png)
 
 ### 2. Ultrasonic Parking Sensor
 HC-SR04 ultrasonic sensor and a piezo buzzer. The buzzer beeps faster as an object gets closer, and stays on below 10 cm.
 File: `parking_sensor.ino`
 
+![Parking sensor](parking%20sensor.png)
+
 ### 3. LED Brightness Control with PWM
 Controls LED brightness using analogWrite on pin 6 (PWM) and visualizes the PWM waveform on an oscilloscope. Duty cycle steps: 0, 40, 128, 255.
 File: `pwm_oscilloscope.ino`
 
 ![PWM waveform](pwm_waveform.png)
+
 ### 4. Parking Sensor with LED Indicators
 Extends the parking sensor with red, yellow and green LEDs on pins 2, 3, 4. Red: closer than 10 cm, yellow: 10 to 100 cm, green: farther than 100 cm. The buzzer beeps faster as the object gets closer.
 File: `parking_sensor_leds.ino`
 
 ![Parking sensor with LEDs](parking_sensor_leds.png)
+
 ### 5. LDR Night Light
 Automatic night light using an LDR and a 10k resistor as a voltage divider on A0. The LED on pin 9 turns ON in darkness and OFF in light, based on a threshold value read with `analogRead()`.
 File: `ldr_night_light.ino`
 
 ![LDR night light](ldr_night_light.png)
+
 ### 6. Servo Control with Potentiometer
 A potentiometer on A0 controls the angle of a servo on pin 9 (0 to 180 degrees). The value read with `analogRead()` is converted to an angle using `map()`, and the angle is printed on the Serial Monitor.
 File: `servo-potentiometer/servo_pot_control.ino`
