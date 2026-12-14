@@ -1,0 +1,16 @@
+#include <Servo.h>
+
+Servo myServo;
+
+void setup() {
+  myServo.attach(9);      // servo signal wire on pin 9
+  Serial.begin(9600);     // start Serial Monitor
+}
+
+void loop() {
+  int val = analogRead(A0);                // read potentiometer (0-1023)
+  int angle = map(val, 0, 1023, 0, 180);   // convert to servo angle (0-180)
+  myServo.write(angle);                    // move servo
+  Serial.println(angle);                   // print angle to Serial Monitor
+  delay(15);                               // give servo time to move
+}
