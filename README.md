@@ -25,6 +25,7 @@ File: `parking_sensor_leds.ino`
 ### 5. LDR Night Light
 Automatic night light using an LDR and a 10k resistor as a voltage divider on A0. The LED on pin 9 turns ON in darkness and OFF in light, based on a threshold value read with `analogRead()`.
 
+![LDR night light](ldr_night_light.png)
 ### 6. Servo Control with Potentiometer
 A potentiometer on A0 controls the angle of a servo on pin 9 (0 to 180 degrees). The value read with `analogRead()` is converted to an angle using `map()`, and the angle is printed on the Serial Monitor.
 File: `servo-potentiometer/servo_pot_control.ino`
@@ -32,6 +33,6 @@ File: `servo-potentiometer/servo_pot_control.ino`
 ![Servo with potentiometer](servo-potentiometer/servo-pot-circuit.png)
 File: `ldr_night_light.ino`
 
-![LDR night light](ldr_night_light.png)
+
 ## Tools
 Arduino Uno, Tinkercad, C/C++
