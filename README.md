@@ -39,6 +39,12 @@ A potentiometer on A0 controls the angle of a servo on pin 9 (0 to 180 degrees).
 File: `servo-potentiometer/servo_pot_control.ino`
 
 ![Servo with potentiometer](servo-pot-circuit.png)
+
+### 7. PIR Motion Alarm
+
+PIR motion sensor, LED and buzzer. When motion is detected, the LED turns on and the buzzer sounds. When motion stops, both turn off. The PIR output stays HIGH for a few seconds after the last movement, so the alarm switches off with a short delay. First part of a Smart Home Security System. File: [`motion_alarm.ino`](motion_alarm.ino)
+
+![PIR motion alarm](motion_alarm.png)
  
 
 
