@@ -45,6 +45,12 @@ File: `servo-potentiometer/servo_pot_control.ino`
 PIR motion sensor, LED and buzzer. When motion is detected, the LED turns on and the buzzer sounds. When motion stops, both turn off. The PIR output stays HIGH for a few seconds after the last movement, so the alarm switches off with a short delay. First part of a Smart Home Security System. File: [`motion_alarm.ino`](motion_alarm.ino)
 
 ![PIR motion alarm](motion_alarm.png)
+
+### 8. TMP36 Digital Thermometer
+
+TMP36 temperature sensor connected to analog pin A0. The sensor outputs 0.5V at 0 °C and rises by 0.01V per °C. The Arduino reads the value with analogRead() (0 to 1023), converts it to voltage, then to temperature in °C, and prints it on the Serial Monitor. File: [`tmp36_thermometer.ino`](tmp36_thermometer.ino)
+
+![TMP36 thermometer](tmp36_thermometer.png)
  
 
 
