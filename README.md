@@ -51,6 +51,12 @@ PIR motion sensor, LED and buzzer. When motion is detected, the LED turns on and
 TMP36 temperature sensor connected to analog pin A0. The sensor outputs 0.5V at 0 °C and rises by 0.01V per °C. The Arduino reads the value with analogRead() (0 to 1023), converts it to voltage, then to temperature in °C, and prints it on the Serial Monitor. File: [`tmp36_thermometer.ino`](tmp36_thermometer.ino)
 
 ![TMP36 thermometer](tmp36_thermometer.png)
+
+### 9. Temperature Alarm
+
+TMP36 temperature sensor, LED and buzzer on an Arduino Uno. The Arduino reads the sensor on A0, converts the reading to voltage and then to temperature in °C, and prints it on the Serial Monitor. An if/else checks the temperature against a limit set in the code (50 °C). The LED and buzzer switch on or off depending on that condition. File: [`temperature_alarm.ino`](temperature_alarm.ino)
+
+![Temperature alarm](temperature_alarm.png)
  
 
 
