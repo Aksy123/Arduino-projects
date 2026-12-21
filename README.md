@@ -57,6 +57,12 @@ TMP36 temperature sensor connected to analog pin A0. The sensor outputs 0.5V at 
 TMP36 temperature sensor, LED and buzzer on an Arduino Uno. The Arduino reads the sensor on A0, converts the reading to voltage and then to temperature in °C, and prints it on the Serial Monitor. An if/else checks the temperature against a limit set in the code (50 °C). The LED and buzzer switch on or off depending on that condition. File: [`temperature_alarm.ino`](temperature_alarm.ino)
 
 ![Temperature alarm](temperature_alarm.png)
+
+### 10. Temperature Alarm with Hysteresis
+
+TMP36 temperature sensor, LED and buzzer on an Arduino Uno. The Arduino reads the sensor on A0, converts the reading to voltage and then to temperature in °C, and prints it on the Serial Monitor. The alarm turns ON above 50 °C and turns OFF only when the temperature drops below 45 °C. Between 45 and 50 °C it keeps its previous state, so the LED and buzzer don't flicker around the limit. This on/off gap is called hysteresis. File: [`temperature_alarm_hysteresis.ino`](temperature_alarm_hysteresis.ino)
+
+![Temperature alarm with hysteresis](temperature_alarm_hysteresis.png)
  
 
 
