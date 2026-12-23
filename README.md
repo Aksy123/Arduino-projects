@@ -63,6 +63,14 @@ TMP36 temperature sensor, LED and buzzer on an Arduino Uno. The Arduino reads th
 TMP36 temperature sensor, LED and buzzer on an Arduino Uno. The Arduino reads the sensor on A0, converts the reading to voltage and then to temperature in °C, and prints it on the Serial Monitor. The alarm turns ON above 50 °C and turns OFF only when the temperature drops below 45 °C. Between 45 and 50 °C it keeps its previous state, so the LED and buzzer don't flicker around the limit. This on/off gap is called hysteresis. File: [`temperature_alarm_hysteresis.ino`](temperature_alarm_hysteresis.ino)
 
 ![Temperature alarm with hysteresis](temperature_alarm_hysteresis.png)
+
+### 11. Automatic Fan Speed Control
+
+TMP36 temperature sensor, DC motor and NPN transistor on an Arduino Uno. The Arduino reads the sensor on A0, converts the reading to voltage and then to temperature in °C. The motor speed is controlled using PWM on pin 9. The fan remains OFF below 25°C, runs at low speed from 25°C to below 30°C, medium speed from 30°C to below 35°C, and high speed at 35°C and above.
+
+File: [`automatic_fan.ino`](automatic_fan.ino)
+
+![Automatic fan](automatic-fan.png)
  
 
 
